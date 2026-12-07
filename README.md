@@ -1,29 +1,18 @@
-# 🚀 My Personal Portfolio
+# An Thuan — Game & Software Portfolio
 
-Chào mừng bạn đến với Repository Portfolio của mình! Đây là nơi mình trình bày các kỹ năng, dự án cá nhân và lộ trình phát triển trong ngành CNTT.
+Personal portfolio for an Information Technology student at Ho Chi Minh City University of Education (2023–2027).
 
-## 📂 Nội dung Portfolio
-- **Giới thiệu:** Thông tin cá nhân và mục tiêu nghề nghiệp (Game Dev/Tester).
-- **Dự án:**
-    - **Website Mì Cay:** Thiết kế Fullstack & UI/UX.
-    - **Lập trình WinForms:** Ứng dụng Desktop với C#.
-    - **CTDL & Giải thuật:** Tối ưu hóa logic.
-- **Chứng chỉ:** Tổng hợp các khóa học từ Coursera và EF SET.
+- Featured project: PokeLit Bot Lite — personal gameplay automation and analysis toolkit
+- Minecraft modding and troubleshooting
+- Spicy Noodle Restaurant Website and C# WinForms application
+- Skills, education, certifications and resume
 
-## 🛠 Tech Stack
-- **Giao diện:** HTML5, CSS3 (Custom Styles), FontAwesome.
-- **Hosting:** [GitHub Pages](https://anthuannn.github.io/)
-- **Thiết kế:** Figma.
+Live website: https://anthuannn.github.io/
 
-## 📸 Hình ảnh mô tả
-*Vui lòng xem các ảnh `demo_micay.png` và `demo_portfolio.jpg` trong thư mục gốc để thấy giao diện thực tế.*
+## Run locally
+Open `index.html` in a web browser. No build step, dependencies or external assets are required.
 
-## 📖 Cách sử dụng
-Để xem trang web trực tiếp, hãy truy cập: [anthuannn.github.io](https://anthuannn.github.io/)
+## Publish
+Upload `index.html`, `portrait.jpg`, `CV_VuNgocAnThuan.pdf` and optionally `README.md` to the root of the existing repository. Commit to the branch used by GitHub Pages. Keep the original LICENSE and existing folders. Use a separate branch first if you want to review before publishing.
 
-Nếu bạn muốn chạy ở máy cá nhân:
-1. Clone repo: `git clone https://github.com/anthuannn/anthuannn.github.io.git`
-2. Mở file `index.html` bằng trình duyệt bất kỳ.
-
----
-© 2026 **Vũ Ngọc An Thuận** - MSSV: 49.01.104.147
+The PokeLit case study is a summary based on the current CV and prior project description; review it against the actual source before submission. Replace the concept graphic with a genuine, authorized screenshot if available. The included PDF and portrait contain personal information; review them before publishing.
